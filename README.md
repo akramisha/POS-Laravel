@@ -58,7 +58,6 @@ The goal is a simple, no-clutter POS flow that's easy to set up locally and easy
 - PHP >= 8.1
 - Composer
 - MySQL
-- Node.js & npm (if compiling frontend assets)
 
 ### Installation
 
