@@ -118,6 +118,8 @@ POS-Laravel/
 ├── resources/views/        # Blade templates (UI)
 ├── routes/
 │   └── web.php             # Application routes
+├── screenchots/
+│   └── receipt.png
 └── .env.example
 ```
 
