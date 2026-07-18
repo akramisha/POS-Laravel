@@ -28,9 +28,9 @@ The goal is a simple, no-clutter POS flow that's easy to set up locally and easy
 
 > _Add screenshots or a short demo GIF here once available — e.g. login screen, admin dashboard, cashier cart view, and a sample receipt._
 
-| Login | Admin Dashboard | Cashier Cart |
+| Receipt | Product-list | Cashier Cart |
 |:---:|:---:|:---:|
-| _screenshot_ | _screenshot_ | _screenshot_ |
+| [ Receipt ]( screenshots/receipt.png ) | [ Product-List ]( screenshots/product-list.png ) | [ Cashier Cart ]( screenshots/cart-page.png ) |
 
 ---
 
